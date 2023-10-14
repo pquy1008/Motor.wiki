@@ -1,3 +1,3 @@
 Welcome to the Motor wiki!
 
-![javis](https://github.com/pquy1008/Motor/assets/9004831/89c5fd61-43da-4675-a18e-7f02364797da)
+![javis](https://github.com/pquy1008/Motor/assets/9004831/3b8ca577-49b7-41ba-877c-0c0992320bb3)
